@@ -1,0 +1,13 @@
+build/
+build-direct/
+*.exe
+*.obj
+*.o
+*.ilk
+*.pdb
+*.ptx
+*.cubin
+*.ncu-rep
+*.nsys-rep
+*.csv
+*.log
