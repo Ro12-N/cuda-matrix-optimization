@@ -184,24 +184,8 @@ Look for:
 - `bar.sync`
 - `fma.rn.f32`
 
-See [docs/ptx_notes.md](docs/ptx_notes.md) for what these patterns mean.
 
-## Suggested Results Table
 
-Use [results/benchmark_template.md](results/benchmark_template.md) to record:
-
-- matrix size
-- runtime
-- GFLOPS
-- speedup
-- validation result
-- Nsight observations
-
-## Resume Bullet
-
-After collecting real benchmark numbers on your GPU, you can use a line like:
-
-> Optimized CUDA matrix-multiply kernels in C++, achieving 3x-6x speedup over a naive baseline via shared-memory tiling and improved memory access patterns; validated correctness against a CPU reference and analyzed PTX plus memory throughput in Nsight Compute.
 
 ## Next Improvements
 
